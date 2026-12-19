@@ -1,0 +1,8 @@
+device_id,brand,model,cycle_count,original_capacity_mah,current_capacity_mah,battery_pct,internal_temp_c,ds18b20_surface_temp_c,ina219_voltage_v,ina219_current_ma,screen_on_time_min,daily_consumption_mah,usage_classification
+dev-pixel7a-lab01,Google,Pixel 7a,284,4385,3960,84,34.1,32.2,5.09,1620,248,2340,Moderately Used
+dev-pixel7a-lab01,Google,Pixel 7a,284,4385,3960,78,33.2,31.4,5.08,1540,210,2120,Moderately Used
+dev-pixel7a-lab01,Google,Pixel 7a,285,4385,3958,64,31.8,29.9,4.98,48,185,1940,Moderately Used
+dev-galaxy-s22-lab02,Samsung,Galaxy S22,642,3700,2940,52,36.8,34.9,5.04,1320,390,2890,Heavily Used
+dev-galaxy-s22-lab02,Samsung,Galaxy S22,643,3700,2938,41,35.4,33.6,4.96,52,340,2710,Heavily Used
+dev-new-unit-lab03,OnePlus,OnePlus 12R,24,5500,5450,91,29.5,28.1,5.12,1880,145,1650,New / Very Lightly Used
+dev-light-unit-lab04,Xiaomi,Xiaomi 13,128,4500,4290,72,30.9,29.3,5.05,1490,195,1890,Lightly Used

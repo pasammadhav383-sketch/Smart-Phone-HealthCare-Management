@@ -1,0 +1,6 @@
+{
+  "name": "SmartPhoneX",
+  "description": "IoT-based smartphone health monitoring, usage analytics, and battery-life prediction platform combining ESP32, INA219, DS18B20 hardware telemetry with Android diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
